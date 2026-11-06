@@ -284,7 +284,7 @@
     {
       "name": "foundation-internal.eclipseide",
       "github_id": "eclipse-ide",
-      "base_template": "https://github.com/EclipseFdn/otterdog-defaults#otterdog-defaults.libsonnet@foundation-internal"
+      "base_template": "https://github.com/EclipseFdn/otterdog-defaults#otterdog-defaults.libsonnet@13af5c23aa204339dfc15400dca34cb90d78d1fb"
     },
     {
       "name": "foundation-internal.sig.rust",
