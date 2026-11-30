@@ -1,7 +1,0 @@
-name: Upload sbom data to https://sbom.eclipse.org
-description: |-
-  This policy uploads generated sbom data to https://sbom.eclipse.org.
-type: dependency_track_upload
-config:
-  artifact_name: "eclipse-sbom-data"
-  workflow_filter: "eclipse-csi/workflows/.github/workflows/store-sbom-data.yml.*"
