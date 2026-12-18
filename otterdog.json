@@ -1185,7 +1185,8 @@
     },
     {
       "name": "iot.streamsheets",
-      "github_id": "eclipse-streamsheets"
+      "github_id": "eclipse-streamsheets",
+      "archived": true
     },
     {
       "name": "technology.microprofile",
